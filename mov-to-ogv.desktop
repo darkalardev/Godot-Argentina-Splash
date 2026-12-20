@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Convertir a OGV (Godot)
+Comment=Convierte un video (ej. ProRes) a OGV Theora/Vorbis para Godot
+Exec=/home/your_user/.local/bin/mov-to-ogv.sh %f
+Icon=video-x-generic
+Terminal=false
+Categories=AudioVideo;
+MimeType=video/quicktime;video/mp4;video/x-matroska;video/webm;video/x-msvideo;
