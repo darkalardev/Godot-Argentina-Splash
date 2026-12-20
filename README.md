@@ -15,6 +15,7 @@ Un archivo de video en formato `.ogv` listo para integrarse en **Godot Engine** 
 ## Contribuciones y uso libre
 - **Uso libre:** Cualquier desarrollador es libre de utilizar este *splash screen* en sus proyectos personales o comerciales.
 - **Compartí tu versión:** Te invitamos a crear y subir tu propia variante del video dentro de la carpeta `Videos/` mediante un **Pull Request (PR)** para que otros desarrolladores de la comunidad también puedan utilizarla, así como enviar mejoras sobre los archivos existentes.
+- **Sin contenido generado con IA:** Por favor, no envíes videos generados o editados con inteligencia artificial. Buscamos que todas las variantes sean creadas y animadas de forma manual por artistas y desarrolladores de la comunidad.
 
 ## Juegos que utilizan esta representación
 ¿Tu juego usa este *splash screen*? ¡Sumalo a la lista enviando un **PR** con el `README.md` actualizado!
